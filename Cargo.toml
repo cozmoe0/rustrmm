@@ -52,7 +52,7 @@ hkdf = "0.13"
 chacha20poly1305 = "0.11"
 ed25519-dalek = "3"
 argon2 = "0.6"
-age = "0.12"
+age = "0.13"
 rcgen = { version = "0.14", features = ["x509-parser"] }
 x509-parser = "0.18"
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "logging", "tls12"] }
@@ -71,7 +71,7 @@ hostname = "0.4"
 windows-service = "0.8"
 wmi = "0.18"
 winreg = "0.56"
-windows = "0.62"
+windows = "0.101"
 
 # Server
 axum = { version = "0.8", features = ["ws", "macros"] }
@@ -83,9 +83,9 @@ sqlx = { version = "0.9", default-features = false, features = ["runtime-tokio",
 rust-embed = { version = "8", features = ["mime-guess"] }
 mime_guess = "2"
 sha1 = "0.11"
-qrcode = { version = "0.14", default-features = false, features = ["svg"] }
+qrcode = { version = "0.15", default-features = false, features = ["svg"] }
 webauthn-rs = { version = "0.6", features = ["danger-allow-state-serialisation"] }
-croner = "4"
+croner = "5"
 chrono-tz = { version = "0.10.4", default-features = false, features = ["std"] }
 regex = { version = "1.13.1", default-features = false, features = ["std", "perf", "unicode"] }
 zstd = "0.14"
@@ -97,7 +97,7 @@ object_store = { version = "0.14", default-features = false, features = ["aws-ba
 zip = { version = "9", default-features = false, features = ["deflate"] }
 # Ticketing: Markdown rendering for e-mail (always sanitised), inbound MIME parsing.
 pulldown-cmark = { version = "0.13.6", default-features = false, features = ["html"] }
-ammonia = "=4.2.5"
+ammonia = "=4.2.6"
 mail-parser = "1.0.1"
 # Phase 11: OpenAPI generation, PDF reports, SVG sanitising, JWT/JWKS verification (ring is
 # already the rustls provider), PNG re-encoding for PDF logos.
