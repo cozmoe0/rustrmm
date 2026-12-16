@@ -81,7 +81,7 @@ ring.workspace = true
 flate2.workspace = true
 # Settings -> Code signing: Authenticode/CMS signer certificates, MSI compound files.
 x509-parser.workspace = true
-cfb = "0.16"
+cfb = "0.17"
 
 [dev-dependencies]
 rustrmm-proto = { workspace = true, features = ["tungstenite"] }
